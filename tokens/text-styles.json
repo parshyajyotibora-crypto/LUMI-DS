@@ -1,0 +1,558 @@
+{
+  "$schema": "gitlumi/figma-document/v1",
+  "documentId": "draft-mxg64ydm-7bvlalrk",
+  "exportedAt": "2026-12-15T10:26:27.230Z",
+  "collections": [],
+  "styles": [
+    {
+      "id": "S:035621d20cf3f11917ed1c64b9c3cf3b8f1dbb0f,",
+      "name": "Heading/Modal",
+      "description": "▸ Use to introduce sections within a page. Pairs with Body/Supporting as subtitle",
+      "kind": "text",
+      "fontName": {
+        "family": "Inter",
+        "style": "Semi Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 600
+        }
+      },
+      "fontSize": 19,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": -0.4000000059604645
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    {
+      "id": "S:128ca98a317e28ad527c20910856297c3ec59df9,",
+      "name": "Heading/Modal Emphasized",
+      "description": "▸ Use to introduce sections within a page. Pairs with Body/Supporting as subtitle",
+      "kind": "text",
+      "fontName": {
+        "family": "Inter",
+        "style": "Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 700
+        }
+      },
+      "fontSize": 19,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": -0.4000000059604645
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    {
+      "id": "S:cfcd2ef74631b1eab5ce687cdd90cdf94db8129d,",
+      "name": "Heading/Section",
+      "description": "▸ Use to introduce sections within a page. Pairs with Body/Supporting as subtitle",
+      "kind": "text",
+      "fontName": {
+        "family": "Inter",
+        "style": "Semi Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 600
+        }
+      },
+      "fontSize": 17,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": -0.4000000059604645
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    {
+      "id": "S:e7115a37491d147076109e2b6a8e69cc9e756bb1,",
+      "name": "Heading/Section Emphasized",
+      "description": "▸ Bold Fonts: Use to introduce sections within a page. Pairs with Body/Supporting as subtitle",
+      "kind": "text",
+      "fontName": {
+        "family": "Inter",
+        "style": "Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 700
+        }
+      },
+      "fontSize": 17,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": -0.4000000059604645
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    {
+      "id": "S:dd31fe5e1dd0f7fd7aa3ebbbe4b0eba0f0001beb,",
+      "name": "Heading/Subsection",
+      "description": "▸ Use to introduce sub-sections within a section. Pairs with Body/Supporting as subtitle",
+      "kind": "text",
+      "fontName": {
+        "family": "Inter",
+        "style": "Semi Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 600
+        }
+      },
+      "fontSize": 15,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": -0.20000000298023224
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    {
+      "id": "S:6f3f020e431db0297f17d74870b755dc1c22c71d,",
+      "name": "Heading/Subsection Emphasized",
+      "description": "▸ Use to introduce sub-sections within a section. Pairs with Body/Supporting as subtitle",
+      "kind": "text",
+      "fontName": {
+        "family": "Inter",
+        "style": "Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 700
+        }
+      },
+      "fontSize": 15,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": -0.20000000298023224
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    {
+      "id": "S:b73d666d763959cc7ea2d54345684bdaa610cacc,",
+      "name": "Title/Prominent",
+      "description": "▸ Default title in components. Use when component needs a  title to clearly summarize the content and be easily scannable",
+      "kind": "text",
+      "fontName": {
+        "family": "Inter",
+        "style": "Semi Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 600
+        }
+      },
+      "fontSize": 17,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": -0.4000000059604645
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    {
+      "id": "S:d588b4dbbe9fc59bf5791e6221a65b41059b60eb,",
+      "name": "Title/Body",
+      "description": "▸ Use when title is needed but visual emphasis must remain subtle (a body title)",
+      "kind": "text",
+      "fontName": {
+        "family": "Inter",
+        "style": "Semi Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 600
+        }
+      },
+      "fontSize": 15,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": -0.20000000298023224
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    {
+      "id": "S:d003b426731a7b41f81da0a2714411dab9f3e2b8,",
+      "name": "Label/Default",
+      "description": "▸ Use for single-line text that communicates key state, information or interaction within a component. Can be used in repeated patterns (e.g. key-value pairs, tags)",
+      "kind": "text",
+      "fontName": {
+        "family": "Inter",
+        "style": "Medium",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 500
+        }
+      },
+      "fontSize": 15,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    {
+      "id": "S:b8bb9d7ee5089db56a99eab1ffcb713bceaba312,",
+      "name": "Label/Supporting",
+      "description": "▸ Use when text provides additional context or secondary information",
+      "kind": "text",
+      "fontName": {
+        "family": "Inter",
+        "style": "Medium",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 500
+        }
+      },
+      "fontSize": 13,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    {
+      "id": "S:a033efdda51416fece7a55695eef9836e9b39f0d,",
+      "name": "Label/Supporting Emphasized",
+      "description": "",
+      "kind": "text",
+      "fontName": {
+        "family": "Inter",
+        "style": "Semi Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 600
+        }
+      },
+      "fontSize": 13,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    {
+      "id": "S:0708ea35c7af5fdfbdd3becfa943e420ff439e8b,",
+      "name": "Label/Caption",
+      "description": "˃ Medium font - Use to provide additional context in tight spaces. \n\n⚠️ Use sparingly as it affects readability",
+      "kind": "text",
+      "fontName": {
+        "family": "Inter",
+        "style": "Medium",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 500
+        }
+      },
+      "fontSize": 12,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 16
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": -0.20000000298023224
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    {
+      "id": "S:ebdd6f52c707aa13eeda923b0f8da133cd83fba1,",
+      "name": "Label/Caption Regular",
+      "description": "˃ Regular font - Use to provide additional context in tight spaces.",
+      "kind": "text",
+      "fontName": {
+        "family": "Inter",
+        "style": "Regular",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 400
+        }
+      },
+      "fontSize": 12,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 16
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": -0.20000000298023224
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    {
+      "id": "S:6e91cd573ff1447ab1b5144c697c13c61b9c6a7b,",
+      "name": "Label/All Caps",
+      "description": "▸ Use to provide additional context in tight spaces. \n\n⚠️ Use sparingly as it affects readability",
+      "kind": "text",
+      "fontName": {
+        "family": "Inter",
+        "style": "Semi Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 600
+        }
+      },
+      "fontSize": 12,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 16
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 1
+      },
+      "textCase": "UPPER",
+      "textDecoration": "NONE"
+    },
+    {
+      "id": "S:d6acf42b46321a7f85e52775d1641f44af241320,",
+      "name": "Label/Tiny",
+      "description": "▸ Use to provide additional context in tight spaces. \n\n⚠️ Use sparingly as it affects readability",
+      "kind": "text",
+      "fontName": {
+        "family": "Inter",
+        "style": "Medium",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 500
+        }
+      },
+      "fontSize": 11,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 16
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    {
+      "id": "S:1bf9ec73ebecb47d4b4bdd4277105a73febfa064,",
+      "name": "Label/Tiny Regular",
+      "description": "Regular Font Weight. Use to provide additional context in tight spaces. \n\n⚠️ Use sparingly as it affects readability",
+      "kind": "text",
+      "fontName": {
+        "family": "Inter",
+        "style": "Regular",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 400
+        }
+      },
+      "fontSize": 11,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 16
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    {
+      "id": "S:d6ec37778d95bd160dd4b3b91dd081c09c69e13a,",
+      "name": "Body/Callout",
+      "description": "▸ Use to highlight key information or data that need to stand out within a section. \n\n⚠️ Typically used once per page, but can also be applied to multiple instances within same content block if they follow a consistent structure",
+      "kind": "text",
+      "fontName": {
+        "family": "Inter",
+        "style": "Semi Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 600
+        }
+      },
+      "fontSize": 17,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    {
+      "id": "S:6fdc1806fa9254ac35224ff36af20f931c8e56e1,",
+      "name": "Body/Strong",
+      "description": "▸ Use to highlight keywords or phrases within a content block or paragraph \n\n▸ Use to highlight functional actions (e.g. CTA)",
+      "kind": "text",
+      "fontName": {
+        "family": "Inter",
+        "style": "Semi Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 600
+        }
+      },
+      "fontSize": 15,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    {
+      "id": "S:0c03514f2fe560c9050f2c42e2684226cc47049d,",
+      "name": "Body/Default",
+      "description": "▸ Use for general paragraph text and user-inputted values",
+      "kind": "text",
+      "fontName": {
+        "family": "Inter",
+        "style": "Regular",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 400
+        }
+      },
+      "fontSize": 15,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    {
+      "id": "S:953bf49505eea1c65b531c38387b434ee0e1c11c,",
+      "name": "Body/Supporting",
+      "description": "▸ Use for less prominent details (like captions, footnotes, and supporting information) \n\n▸ Use for overline/underline labels in key value displays\n\n▸Usually paired with title styles, as a subtitle",
+      "kind": "text",
+      "fontName": {
+        "family": "Inter",
+        "style": "Regular",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 400
+        }
+      },
+      "fontSize": 13,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    {
+      "id": "S:772482cbcf19f3d055439238fca2c869c2140ae2,",
+      "name": "Link/Default",
+      "description": "",
+      "kind": "text",
+      "fontName": {
+        "family": "Inter",
+        "style": "Semi Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 600
+        }
+      },
+      "fontSize": 15,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "UNDERLINE"
+    },
+    {
+      "id": "S:f94abf2f7214c130e9230e418f65b26804d09d07,",
+      "name": "Link/Supporting",
+      "description": "",
+      "kind": "text",
+      "fontName": {
+        "family": "Inter",
+        "style": "Semi Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 600
+        }
+      },
+      "fontSize": 13,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "UNDERLINE"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "$schema": "gitlumi/figma-document/v1",
+  "documentId": "draft-mxg64ydm-7bvlalrk",
+  "exportedAt": "2026-12-15T10:26:27.230Z",
+  "collections": [],
+  "styles": [
+    {
+      "id": "S:acb83af4b134e9fc163ab9363b2d32d9a75c2ee7,",
+      "name": "Tag/Text",
+      "description": "Purple-to-teal text gradient. Teal endpoint #0C7684 provides at least4.59:1 against the supplied pastel surface; typography follows tag size.",
+      "kind": "paint",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.33725491166114807,
+                "g": 0.16862745583057404,
+                "b": 0.8352941274642944,
+                "a": 1
+              },
+              "position": 0.19570818543434143,
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:26959:53"
+                }
+              }
+            },
+            {
+              "color": {
+                "r": 0.0470588244497776,
+                "g": 0.4627451002597809,
+                "b": 0.5176470875740051,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:26959:54"
+                }
+              }
+            }
+          ],
+          "gradientTransform": [
+            [
+              0.9106565713882446,
+              -0.1729765087366104,
+              0.21907590329647064
+            ],
+            [
+              -2.411706390148538e-8,
+              0.019931962713599205,
+              0.4850510358810425
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S:d49a3fde19a5b060d4cf4981ee0323f330a8a4f2,",
+      "name": "Tag/Sparkle",
+      "description": "Exact multicolor sparkle gradient from the supplied New tag reference.",
+      "kind": "paint",
+      "paints": [
+        {
+          "type": "GRADIENT_LINEAR",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "gradientStops": [
+            {
+              "color": {
+                "r": 0.929411768913269,
+                "g": 0.250980406999588,
+                "b": 0.5568627715110779,
+                "a": 1
+              },
+              "position": 0.08567291498184204,
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:26959:55"
+                }
+              }
+            },
+            {
+              "color": {
+                "r": 0.33725491166114807,
+                "g": 0.16862745583057404,
+                "b": 0.8352941274642944,
+                "a": 1
+              },
+              "position": 0.629249095916748,
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:26959:56"
+                }
+              }
+            },
+            {
+              "color": {
+                "r": 0.07450980693101883,
+                "g": 0.7058823704719543,
+                "b": 0.7882353067398071,
+                "a": 1
+              },
+              "position": 1,
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:26959:57"
+                }
+              }
+            }
+          ],
+          "gradientTransform": [
+            [
+              0.7874855995178223,
+              -0.14037492871284485,
+              0.07018744945526123
+            ],
+            [
+              -0.002459967043250799,
+              0.017002832144498825,
+              0.49149858951568604
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
